@@ -1,6 +1,7 @@
 #pragma once
 
 #include <array>
+#include <cstddef>
 
 enum class JointType {
     Head = 0,
@@ -30,5 +31,5 @@ public:
     void setJoint(JointType joint, float x, float y);
 
 private:
-    std::array<Point2D, static_cast<size_t>(JointType::Count)> m_joints;
+    std::array<Point2D, static_cast<std::size_t>(JointType::Count)> m_joints;
 };
